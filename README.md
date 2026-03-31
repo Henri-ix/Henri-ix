@@ -1,4 +1,4 @@
-## U:\MilkyWay\Sol\Earth\Humans\Ioannis.exe
+## /Universe/MilkyWay/Sol/Earth/Humans/Ioannis.exe
 
 <!--
 **Henri-ix/Henri-ix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
